@@ -1,0 +1,5 @@
+class,precision,recall,f1,support
+Normal,0.794,0.862,0.827,1954
+GPS Spoofing,0.849,0.777,0.811,1961
+macro avg,0.8215,0.8195,0.819,3915
+accuracy,0.819,0.819,0.819,3915

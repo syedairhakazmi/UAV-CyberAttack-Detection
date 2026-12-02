@@ -1,0 +1,2 @@
+model,n_params,total_epochs,best_val_acc,test_acc,macro_f1,avg_epoch_time_s,total_train_time_s,seq_len,stride,batch_size,lr,device,gpu,vram_gb,n_features,n_classes,classification,best_epoch,early_stop_epoch,patience,optimizer,lr_scheduler,loss,gradient_clip,dropout
+VTOLTCNClassifier,2381955,16,0.819,0.819,0.819,6.2,98.6,200,25,256,0.0003,cuda,Tesla T4,15.6,95,2,binary (Normal vs GPS Spoofing),6,16,10,AdamW,OneCycleLR,FocalLoss(gamma=2.0),1.0,0.25
